@@ -1,7 +1,6 @@
 ### Consultoría E-Sport - Reto 1
 
 * [Home / Inicio](Home)
-* [Visión General del Proyecto](Vision-General-del-Proyecto)
 
 ---
 ### Documentación por Módulos
