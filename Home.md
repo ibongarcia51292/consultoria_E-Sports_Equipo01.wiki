@@ -11,7 +11,7 @@ Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (1º DAW)[cit
 - Documentación de Requisitos[cite: 8].
 - Diagramas UML de Casos de Uso[cite: 8].
 - Diseños de Base de Datos (MER y Relacional)[cite: 8, 9].
-- Prototipo en Java (Gestión en memoria por consola)[cite: 8].
+- Prototipo en Java [cite: 8].
 
 ## Enlaces Rápidos
 - [Documento de Requisitos](Requisitos-del-Sistema)
