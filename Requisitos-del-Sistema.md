@@ -51,3 +51,5 @@ Estas restricciones se documentan en esta fase para el diseño de los modelos de
 2. **Limite de jugadores por equipo:** Cada equipo podrá tener como máximo 6 jugadores.
 3. **Mínimo de jugadores para competición:** Un equipo debe contar con un mínimo de 2 jugadores para poder generar el calendario.
 4. **Cierre de inscripciones:** Una vez generado el calendario de la competición, la estructura de equipos y jugadores no se podrá modificar.
+
+[Requisitos del Sistema.pdf](https://github.com/user-attachments/files/34425324/Requisitos.del.Sistema.pdf)
