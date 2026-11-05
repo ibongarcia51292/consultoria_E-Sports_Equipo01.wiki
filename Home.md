@@ -1,4 +1,4 @@
-<img width="2000" height="1414" alt="PORTADA RETO" src="https://github.com/user-attachments/assets/0aba5c6d-abc6-412e-9592-518aec39220f" />
+<img width="900" height="700" alt="PORTADA RETO" src="https://github.com/user-attachments/assets/0aba5c6d-abc6-412e-9592-518aec39220f" />
 
 # Reto 1: Consultoría E-Sport
 
