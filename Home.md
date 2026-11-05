@@ -1,4 +1,4 @@
-<img width="1414" height="1000" alt="portada_reto1" src="https://github.com/user-attachments/assets/5695515e-49ec-4baf-a56d-4612a955a856" />
+<img width="1414" height="1600" alt="portada_reto1" src="https://github.com/user-attachments/assets/5695515e-49ec-4baf-a56d-4612a955a856" />
 
 # 🏠 Reto 1: Consultoría E-Sport
 
