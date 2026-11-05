@@ -2,7 +2,7 @@
 
 # Reto 1: Consultoría E-Sport
 
-Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (1º DAW). 
+Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (Equipo 01). 
 
 ## Resumen del Reto
 Una empresa de E-Sport nos ha contratado para que realicemos mejoras en su sistema de
