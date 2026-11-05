@@ -12,7 +12,7 @@
   * [Modelo Entidad-Relación (MER)](Modelo-Entidad-Relacion)
   * [Modelo Relacional](Modelo-Relacional)
 * **Programación (Java)**
-  * [Arquitectura del Software (Java)](Arquitectura del Software (Java))
+  * [Arquitectura del Software](Programación)
   * [Manual de Pruebas y Validación](Manual-de-Pruebas)
 
 ---
