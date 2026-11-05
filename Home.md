@@ -5,9 +5,9 @@
 Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (1º DAW). 
 
 ## Resumen del Reto
-*Una empresa de E-Sport nos ha contratado para que realicemos mejoras en su sistema de
+Una empresa de E-Sport nos ha contratado para que realicemos mejoras en su sistema de
 información. Desean una aplicación que gestione una competición e-sport asociada a un
-juego concreto, por otro lado también hemos creado diagramas de uso, UML, modelos Entidad-Relación y Modelo Relacional. *
+juego concreto, por otro lado también hemos creado diagramas de uso, UML, modelos Entidad-Relación y Modelo Relacional.
 
 ## Objetivos de la Fase 1
 - Documentación de Requisitos.
