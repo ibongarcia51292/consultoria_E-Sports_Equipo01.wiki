@@ -2,18 +2,20 @@
 
 # Reto 1: Consultoría E-Sport
 
-Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (1º DAW)[cite: 1, 2]. 
+Bienvenido a la Wiki oficial del proyecto **Consultoría E-Sport** (1º DAW). 
 
 ## Resumen del Reto
-*(Breve descripción del contexto planteado por la empresa de E-Sports)*[cite: 3]
+*Una empresa de E-Sport nos ha contratado para que realicemos mejoras en su sistema de
+información. Desean una aplicación que gestione una competición e-sport asociada a un
+juego concreto, por otro lado también hemos creado diagramas de uso, UML, modelos Entidad-Relación y Modelo Relacional. *
 
 ## Objetivos de la Fase 1
-- Documentación de Requisitos[cite: 8].
-- Diagramas UML de Casos de Uso[cite: 8].
-- Diseños de Base de Datos (MER y Relacional)[cite: 8, 9].
-- Prototipo en Java [cite: 8].
+- Documentación de Requisitos.
+- Diagramas UML de Casos de Uso.
+- Diseños de Base de Datos (MER y Relacional).
+- Prototipo en Java.
 
 ## Enlaces Rápidos
 - [Documento de Requisitos](Requisitos-del-Sistema)
 - [Diagrama MER](Modelo-Entidad-Relación-(MER))
-- [Repositorio de Código](https://github.com/...)
+- [Repositorio de Código](https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01.git)
