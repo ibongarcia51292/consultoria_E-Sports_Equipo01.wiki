@@ -44,7 +44,7 @@ Los requisitos no funcionales describen el entorno de desarrollo y las restricci
 
 ---
 
-## Restricciones del Cliente (Reglas de Negocio para el Diseño del Sistema)
+## Restricciones del Cliente
 Estas restricciones se documentan en esta fase para el diseño de los modelos de datos (MER y Relacional) de Bases de Datos y los diagramas de Entornos de Desarrollo, aunque su implementación en Java se realizara en fases posteriores:
 
 1. **Numero par de equipos:** La competición debe estar formada por un numero par de equipos.
