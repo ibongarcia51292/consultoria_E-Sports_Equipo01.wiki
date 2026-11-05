@@ -39,6 +39,7 @@ Los requisitos no funcionales describen el entorno de desarrollo y las restricci
 
 ### Organización del Proyecto
 * **RNF-04: Gestión de Código en GitHub**
+
   * El código fuente de Java y la documentación asociada deben estar organizados en el repositorio de GitHub con una carpeta para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando ramas individuales por integrante y la rama principal main para la entrega.
 
 ---
