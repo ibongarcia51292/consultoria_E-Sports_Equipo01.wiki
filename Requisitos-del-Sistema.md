@@ -1,4 +1,4 @@
-# Especificacion de Requisitos del Sistema (Fase 1)
+# Especificación de Requisitos del Sistema (Fase 1)
 
 ## 1. Requisitos Funcionales (Historias de Usuario)
 
@@ -9,6 +9,7 @@
   * El sistema solicita el nombre del equipo y la fecha de fundación mediante Scanner.
   * Los datos se almacenan temporalmente en memoria durante la ejecución.
 
+
 ### HU-02: Registro de datos de un jugador
 
 * **Historia de Usuario:** Como usuario de la aplicación, quiero registrar los datos personales, deportivos y económicos de un jugador para vincularlo a la gestión del sistema.
@@ -17,6 +18,7 @@
   * Se capturan los campos: Nombre, Apellido, Nacionalidad, Fecha de nacimiento, Nickname, Rol y Sueldo.
   * El sistema valida la fecha mediante la clase LocalDate.
 
+
 ### HU-03: Visualización de información en consola
 
 * **Historia de Usuario:** Como usuario de la aplicación, quiero visualizar en pantalla el resumen formateado del equipo y del jugador para confirmar que la información se ha registrado correctamente.
@@ -24,12 +26,14 @@
 * **Criterios de Aceptación:**
   * El sistema imprime por consola los datos utilizando StringBuilder.
 
+
 ### HU-04: Control de Salario Mínimo Interprofesional
 
 * **Historia de Usuario:** Como administrador del sistema, quiero que la aplicación valide que el sueldo del jugador supere el SMI para cumplir con la normativa económica del cliente.
 
 * **Criterios de Aceptación:**
   * Si el sueldo introducido es igual o inferior al SMI (1221.0 €), el programa muestra un mensaje de advertencia y solicita de nuevo el valor.
+
 
 ### HU-05: Validación de campos obligatorios y excepciones
 
@@ -40,6 +44,7 @@
   * Las entradas numéricas e introducción de fechas están protegidas con bloques try-catch (InputMismatchException y DateTimeParseException).
 
 ---
+
 
 ## 2. Requisitos No Funcionales (RNF)
 
@@ -60,7 +65,9 @@
 
   * El código fuente y la documentación estarán organizados en el repositorio de GitHub con carpetas especificas para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando trabajo por ramas individuales y fusión en la rama main.
 
----
+
+***
+
 
 ## 3. Restricciones del Cliente (Reglas de Negocio)
 
