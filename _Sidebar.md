@@ -11,7 +11,6 @@
 
 * **Bases de Datos**
   * [Modelo Entidad-Relación (MER)](Modelo-Entidad-Relacion)
-  * [Modelo Relacional](Modelo-Relacional)
 
 * **Programación (Java)**
   * [Arquitectura del Software](Programación)
