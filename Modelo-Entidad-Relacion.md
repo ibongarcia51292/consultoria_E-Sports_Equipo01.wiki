@@ -1,7 +1,7 @@
 # Modelo Entidad-Relación (MER)
 
 ## 1. Diagrama MER
-*(https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01/blob/main/BasesDeDatos/MER_Reto1(corregido).drawio%20(1).png)*[cite: 8, 9]
+![La imagen de la base de datos](https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01/blob/main/BasesDeDatos/MER_Reto1(corregido).drawio%20(1).png)
 
 ## 2. Descripción de Entidades y Atributos
 * **Entidad 1:** *(Atributos y claves)*
