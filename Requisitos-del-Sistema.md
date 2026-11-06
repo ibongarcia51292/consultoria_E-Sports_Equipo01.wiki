@@ -12,7 +12,7 @@
   * Se solicitaran los campos: Nombre, Apellido, Nacionalidad, Fecha de nacimiento, Nickname, Rol y Sueldo.
 
 * **RF-03: Muestra de Datos Introducidos**
-  * El sistema debe imprimir por consola (usando System.out.println) los datos guardados en memoria del equipo y del jugador para confirmar su correcta introducción.
+  * El sistema debe imprimir por consola (usando System.out.println o .append()) los datos guardados en memoria del equipo y del jugador para confirmar su correcta introducción.
 
 ### Validaciones y Reglas de Negocio
 * **RF-04: Validación del Salario Mínimo**
@@ -29,7 +29,7 @@ Los requisitos no funcionales describen el entorno de desarrollo y las restricci
 
 ### Entorno Técnico y Desarrollo
 * **RNF-01: Lenguaje y Herramientas**
-  * El programa estará escrito en Java utilizando la sintaxis básica aprendida (declaración de variables de tipos primitivos/String, estructuras de control if/while y la clase Scanner).
+  * El programa estará escrito en Java utilizando la sintaxis básica aprendida (declaración de variables de tipos primitivos/String/Stringbuilder, estructuras de control if/while y la clase Scanner).
 
 * **RNF-02: Almacenamiento Temporal en Variables**
   * Para la Fase 1, la información del equipo y del jugador se mantendrá de forma volátil en memoria utilizando variables individuales durante la ejecución del programa por consola.
