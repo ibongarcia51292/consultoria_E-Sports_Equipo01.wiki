@@ -13,4 +13,4 @@ Equipos-Jordnada:(<u>FK_ID_equipos,FK_id_jornada</u>)<br>
 
 
 ## 3. Anotaciones y Restricciones No Modelables
-*(Detallar las restricciones del enunciado que no se pueden representar gráficamente en el MER, como la restricción del máximo de 6 jugadores por equipo)*[cite: 3, 8].
+*(Detallar las restricciones del enunciado que no se pueden representar gráficamente en el MER, como la restricción del máximo de 6 jugadores por equipo)*.
