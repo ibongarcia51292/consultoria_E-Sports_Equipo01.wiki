@@ -1,7 +1,7 @@
 # Modelo Entidad-Relación (MER)
 
 ## 1. Diagrama MER
-![La imagen del diseño grafico de la base de datos](https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01/blob/ba4ecb51d07cd7e976948a6b1470280e55914c09/BasesDeDatos/MER_Reto1.png)
+![La imagen del diseño grafico de la base de datos](https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01/blob/5c622cf9801e6e9a010b24efebd69fc2f5f04d62/BasesDeDatos/MER_Reto1.png)
 
 ## 2. Descripción de Entidades y Atributos
 Jugadores(<u>Id_jugador</u>,nombre,apellido1,apellido2,nacionalidad,fechaNacimiento,nickname,rol,sueldo,FK_id_Equipos)<br>
