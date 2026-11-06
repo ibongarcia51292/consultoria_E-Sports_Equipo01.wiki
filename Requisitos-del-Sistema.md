@@ -63,7 +63,7 @@
 ### 2.2. Organización del Proyecto
 * **RNF-04: Gestión de Código en GitHub**
 
-  * El código fuente y la documentación estarán organizados en el repositorio de GitHub con carpetas especificas para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando trabajo por ramas individuales y fusión en la rama main.
+  * El código fuente y la documentación estarán organizados en el repositorio de GitHub con carpetas específicas para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando trabajo por ramas individuales y fusión en la rama main.
 
 
 ***
