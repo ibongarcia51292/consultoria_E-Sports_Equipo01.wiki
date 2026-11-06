@@ -17,5 +17,5 @@ juego concreto, por otro lado también hemos creado diagramas de uso, UML, model
 
 ## Enlaces Rápidos
 - [Documento de Requisitos](Requisitos-del-Sistema)
-- [Diagrama MER](Modelo-Entidad-Relación)
+- [Diagrama MER](Modelo-Entidad-Relacion)
 - [Repositorio de Código](https://github.com/ibongarcia51292/consultoria_E-Sports_Equipo01.git)
