@@ -1,11 +1,12 @@
 # Diagrama de Casos de Uso
 
 ## 1. Diagrama General
-*(Insertar imagen/exportación del diagrama de casos de uso)*[cite: 8, 9]
+
+<img width="915" height="577" alt="Reto1_Jon Artzeniega_Ibon Garcia_Lier Garrido_Eder Aguirre" src="https://github.com/user-attachments/assets/eff2f25a-12db-4d4b-a1c4-d2a0c2fb003e" />
 
 ## 2. Definición de Actores
-* **Administrador:** *(Descripción de responsabilidades)*[cite: 4]
-* **Usuario:** *(Descripción de responsabilidades)*[cite: 4]
+* **Administrador:** *(Descripción de responsabilidades)*
+* **Usuario:** *(Descripción de responsabilidades)*
 
 ## 3. Especificación de Casos de Uso
 ### CU-01: [Nombre del Caso de Uso]
