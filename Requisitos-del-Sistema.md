@@ -1,55 +1,56 @@
-# Especificación de Requisitos del Sistema (Fase 1)
+# Especificacion de Requisitos del Sistema (Fase 1)
 
-## 1. Requisitos Funcionales (RF)
+## 1. Requisitos Funcionales (Historias de Usuario)
 
-### Gestión de Entrada y Salida de Datos (Consola)
-* **RF-01: Lectura de Datos de un Equipo**
-  * La aplicación debe solicitar por consola y capturar mediante Scanner los datos correspondientes a un equipo.
-  * Se solicitaran los campos: Nombre del equipo y Fecha de fundación.
+### HU-01: Registro de datos de un equipo
+* **Historia de Usuario:** Como usuario de la aplicación, quiero introducir por consola el nombre y la fecha de fundación de un equipo para registrar sus datos iniciales en la memoria del sistema.
+* **Criterios de Aceptación:**
+  * El sistema solicita el nombre del equipo y la fecha de fundación mediante Scanner.
+  * Los datos se almacenan temporalmente en memoria durante la ejecución.
 
-* **RF-02: Lectura de Datos de un Jugador**
-  * La aplicación debe solicitar por consola y capturar mediante Scanner los datos correspondientes a un jugador.
-  * Se solicitaran los campos: Nombre, Apellido, Nacionalidad, Fecha de nacimiento, Nickname, Rol y Sueldo.
+### HU-02: Registro de datos de un jugador
+* **Historia de Usuario:** Como usuario de la aplicación, quiero registrar los datos personales, deportivos y económicos de un jugador para vincularlo a la gestión del sistema.
+* **Criterios de Aceptación:**
+  * Se capturan los campos: Nombre, Apellido, Nacionalidad, Fecha de nacimiento, Nickname, Rol y Sueldo.
+  * El sistema valida la fecha mediante la clase LocalDate.
 
-* **RF-03: Muestra de Datos Introducidos**
-  * El sistema debe imprimir por consola (usando System.out.println o .append()) los datos guardados en memoria del equipo y del jugador para confirmar su correcta introducción.
+### HU-03: Visualización de información en consola
+* **Historia de Usuario:** Como usuario de la aplicación, quiero visualizar en pantalla el resumen formateado del equipo y del jugador para confirmar que la información se ha registrado correctamente.
+* **Criterios de Aceptación:**
+  * El sistema imprime por consola los datos utilizando StringBuilder.
 
-### Validaciones y Reglas de Negocio
-* **RF-04: Validación del Salario Mínimo**
-  * El sistema debe evaluar mediante estructuras condicionales (if) que el sueldo introducido para el jugador sea mayor que el Salario Mínimo Interprofesional (SMI). En caso contrario, debe mostrar un mensaje de advertencia o solicitarlo de nuevo.
+### HU-04: Control de Salario Mínimo Interprofesional
+* **Historia de Usuario:** Como administrador del sistema, quiero que la aplicación valide que el sueldo del jugador supere el SMI para cumplir con la normativa económica del cliente.
+* **Criterios de Aceptación:**
+  * Si el sueldo introducido es igual o inferior al SMI (1221.0 €), el programa muestra un mensaje de advertencia y solicita de nuevo el valor.
 
-* **RF-05: Validación de Campos Obligatorios**
-  * El programa debe comprobar que cadenas de texto clave (como el nombre del equipo o el nickname del jugador) no se queden vacías al leerlas con el Scanner.
+### HU-05: Validación de campos obligatorios y excepciones
+* **Historia de Usuario:** Como usuario de la aplicación, quiero que el sistema controle las entradas vacías y los errores de formato para evitar que el programa falle de forma inesperada.
+* **Criterios de Aceptación:**
+  * No se permite dejar vacíos campos como el nombre del equipo o el nickname.
+  * Las entradas numéricas e introducción de fechas están protegidas con bloques try-catch (InputMismatchException y DateTimeParseException).
 
 ---
 
 ## 2. Requisitos No Funcionales (RNF)
 
-Los requisitos no funcionales describen el entorno de desarrollo y las restricciones técnicas de esta fase.
-
-### Entorno Técnico y Desarrollo
+### 2.1. Entorno y Tecnología
 * **RNF-01: Lenguaje y Herramientas**
-  * El programa estará escrito en Java utilizando la sintaxis básica aprendida (declaración de variables de tipos primitivos/String/Stringbuilder, estructuras de control if/while y la clase Scanner).
-
+  * El programa estará desarrollado en Java aplicando sintaxis básica, estructuras de control, manejo de excepciones (try-catch), uso de Scanner y gestión de fechas con LocalDate.
 * **RNF-02: Almacenamiento Temporal en Variables**
-  * Para la Fase 1, la información del equipo y del jugador se mantendrá de forma volátil en memoria utilizando variables individuales durante la ejecución del programa por consola.
-
+  * Para la Fase 1, la información del equipo y del jugador se mantendrá de forma volátil en memoria mediante variables individuales.
 * **RNF-03: Interfaz de Consola Interactiva**
-  * Toda la interacción con el usuario (petición de datos y mensajes de salida) se realizara a través de la terminal o consola de comandos.
+  * Toda la interacción de entrada y salida de datos se realizara a través de la terminal de comandos.
 
-### Organización del Proyecto
+### 2.2. Organización del Proyecto
 * **RNF-04: Gestión de Código en GitHub**
-
-  * El código fuente de Java y la documentación asociada deben estar organizados en el repositorio de GitHub con una carpeta para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando ramas individuales por integrante y la rama principal main para la entrega.
+  * El código fuente y la documentación estarán organizados en el repositorio de GitHub con carpetas especificas para cada modulo (/Programacion, /BasesDeDatos, /EntornosDeDesarrollo), utilizando trabajo por ramas individuales y fusión en la rama main.
 
 ---
 
-## Restricciones del Cliente
-Estas restricciones se documentan en esta fase para el diseño de los modelos de datos (MER y Relacional) de Bases de Datos y los diagramas de Entornos de Desarrollo, aunque su implementación en Java se realizara en fases posteriores:
+## 3. Restricciones del Cliente (Reglas de Negocio)
 
 1. **Numero par de equipos:** La competición debe estar formada por un numero par de equipos.
-2. **Limite de jugadores por equipo:** Cada equipo podrá tener como máximo 6 jugadores.
-3. **Mínimo de jugadores para competición:** Un equipo debe contar con un mínimo de 2 jugadores para poder generar el calendario.
-4. **Cierre de inscripciones:** Una vez generado el calendario de la competición, la estructura de equipos y jugadores no se podrá modificar.
-
-[Requisitos del Sistema.pdf](https://github.com/user-attachments/files/34425324/Requisitos.del.Sistema.pdf)
+2. **Limite de jugadores por equipo:** Cada equipo podrá tener como máximo 6 jugadores registrados.
+3. **Mínimo de jugadores para competición:** Se exige un mínimo de 2 jugadores por equipo para poder generar las jornadas.
+4. **Cierre de inscripciones:** Una vez generado el calendario de la competición, la estructura de equipos y jugadores quedara congelada.
