@@ -19,6 +19,8 @@ Para que los enfrentamientos se cumplan es necesario que hayan dos equipos, el e
 
 La jornada estará unida con equipos y con enfrentamientos, porque todos los equipos tienen que estar metidos en una jornada, y tienen que estar los enfrentamientos para saber como hacer el calendario de la jornada. La primary key será puesto como un numero que se vaya sumando y usarlo para registrar el numero de jornada.
 
+Los usuarios están metidos en la base de datos aunque no tienen relación con ninguna entidad. Los usuarios están metidos para cuando el reto avance poder meterlos en la base de datos para que puedan ver tanto los enfrentamientos como las jornadas.
+
 ## 3. Anotaciones y Restricciones No Modelables
 Las restricciones de los jugadores serian que no pueden cobrar menos que el salario mínimo interprofesional. 
 
