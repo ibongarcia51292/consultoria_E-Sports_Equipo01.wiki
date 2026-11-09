@@ -28,26 +28,26 @@ Para garantizar la robustez de la aplicación por consola y cumplir con los requ
 ## 4. Reparto de Tareas y Contribuciones
 El desarrollo del código Java se ha dividido y ejecutado de forma colaborativa entre los miembros del equipo:
 
-* **[Todos]:** 
+* **Todos:** 
   * Diseño de la estructura base del `Main`.
   * Programación de los métodos de lectura de datos del Jugador.
 
-* **[Eder]:** 
+* **Eder:** 
   * Desarrollo de las validaciones mediante Expresiones Regulares (Regex) para el filtrado de roles y trigramas de nacionalidad.
   * Desarrollo del algoritmo de validación del Salario Mínimo Interprofesional (SMI) mediante bucles condicionales.
 
-* **[Lier]:**  
+* **Lier:**  
   * Desarrollo del método `leerNombrePropio` con Regex para impedir el uso de números y forzar una longitud mínima de 3 caracteres en nombres y apellidos.
   * Implementación del control de estado para obligar a crear el equipo antes que el jugador.
   * Menú interactivo.
 
-* **[Ibon]:** 
+* **Ibon:** 
   * Integración de la clase `LocalDate` para la gestión segura de fechas.
   * Implementación de los bloques `try-catch` para capturar la excepción `DateTimeParseException`.
   * Programación del método `leerFechaValida`.
   * Captura de excepciones `InputMismatchException` en las entradas numéricas de todo el código.
 
-* **[Jon]:** 
+* **Jon:** 
   * Programación de los métodos de lectura de datos del Equipo.
   * Formateo de la visualización de datos del jugador utilizando `StringBuilder`.
   * Menú interactivo.
