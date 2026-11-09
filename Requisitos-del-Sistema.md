@@ -1,7 +1,7 @@
 # Especificación de Requisitos de Software (ERS)
 
-## 1. Introducción y Alcance del Sistema
-El presente documento define la especificación funcional y no funcional para la plataforma de gestión deportiva y predicción analítica. El sistema permite la administración integral de torneos, etapas y resultados, así como la consulta de métricas e informes y la generación de predicciones mediante Inteligencia Artificial.
+## 1. Introducción
+El documento define la especificación funcional y no funcional para la plataforma de gestión deportiva y predicción analítica. El sistema permite la administración integral de torneos, etapas y resultados, así como la consulta de métricas e informes y la generación de predicciones mediante Inteligencia Artificial.
 
 ---
 
