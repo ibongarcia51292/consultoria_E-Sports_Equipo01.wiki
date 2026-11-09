@@ -14,4 +14,3 @@
 
 * **Programación (Java)**
   * [Arquitectura del Software](Programación)
-  * [Manual de Pruebas y Validación](Manual-de-Pruebas)
