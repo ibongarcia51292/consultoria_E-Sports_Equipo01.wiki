@@ -70,15 +70,25 @@ Perfil estándar autenticado. Sus responsabilidades incluyen:
 | ID | Nombre del Requisito | Descripción | Caso de Uso Asociado |
 
 | **RF-01** | Autenticación | Permitir a usuarios y administradores acceder al sistema mediante credenciales. | Iniciar sesión |
+
 | **RF-02** | Verificación de credenciales | Validar la identidad antes de permitir la navegación y uso de funciones. | Verificar usuario |
+
 | **RF-03** | Mantenimiento de tablas | Permitir al Administrador realizar operaciones CRUD sobre entidades base. | CRUD de las tablas |
+
 | **RF-04** | Cierre de etapas | Habilitar al Administrador para dar por finalizadas las distintas etapas del torneo. | Cerrar etapas |
+
 | **RF-05** | Generación de calendarios | Permitir la creación y distribución automática del calendario de enfrentamientos. | Generar calendarios |
+
 | **RF-06** | Registro de resultados | Permitir la carga e introducción de marcadores por parte del Administrador. | Introducir resultados |
+
 | **RF-07** | Consulta de resultados | Permitir a los usuarios visualizar los marcadores finales de las partidas. | Consultar resultados |
+
 | **RF-08** | Predicción por IA | Analizar datos históricos y predecir el equipo ganador mediante IA. | consultar IA, equipo ganador |
+
 | **RF-09** | Informe última jornada | Generar y presentar el reporte detallado con los resultados de la jornada reciente. | Visualizar informe resultados última jornada |
+
 | **RF-10** | Informe relación equipos | Mostrar análisis comparativos e historial de enfrentamientos entre equipos. | Visualizar informe relación equipos |
+
 | **RF-11** | Visión general de informes | Permitir al Administrador el acceso total a todos los reportes del sistema. | Ver todos los informes |
 
 ---
