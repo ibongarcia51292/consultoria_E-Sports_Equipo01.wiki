@@ -15,8 +15,3 @@
 * **Programación (Java)**
   * [Arquitectura del Software](Programación)
   * [Manual de Pruebas y Validación](Manual-de-Pruebas)
-
----
-### Equipo y Gestión
-* [Organización y Ramas](Organización-y-Ramas)
-* [Historial de Cambios](Changelog)
